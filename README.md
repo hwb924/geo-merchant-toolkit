@@ -16,7 +16,12 @@
 6. **地图认领与百科**：高德/百度商户认领指引
 7. **验证体系**：双周 5 问题 × 5 平台 0–3 分制打分，效果滞后 8–12 周如实预期
 
-完整 SOP 见 [SOP.md](SOP.md)，模板见 [templates/](templates/)。
+完整 SOP 见 [SOP.md](SOP.md)，模板见 [templates/](templates/)：
+
+- [NAP 标准口径表](templates/NAP-template.md)
+- [事实库三区模板](templates/fact-base-three-zones.md)
+- [内容弹药文章模板](templates/content-article-template.md)
+- [验证打分表](templates/verification-scorecard.md)
 
 ## 红线
 
