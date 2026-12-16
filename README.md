@@ -21,6 +21,7 @@
 - [NAP 标准口径表](templates/NAP-template.md)
 - [事实库三区模板](templates/fact-base-three-zones.md)
 - [内容弹药文章模板](templates/content-article-template.md)
+- [问题库生成指南](templates/question-bank-guide.md)
 - [验证打分表](templates/verification-scorecard.md)
 
 ## 红线
