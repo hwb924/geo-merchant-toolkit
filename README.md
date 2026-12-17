@@ -22,6 +22,7 @@
 - [事实库三区模板](templates/fact-base-three-zones.md)
 - [内容弹药文章模板](templates/content-article-template.md)
 - [问题库生成指南](templates/question-bank-guide.md)
+- [平台分发清单](templates/platform-distribution-checklist.md)
 - [验证打分表](templates/verification-scorecard.md)
 
 ## 红线
