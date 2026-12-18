@@ -24,6 +24,7 @@
 - [问题库生成指南](templates/question-bank-guide.md)
 - [平台分发清单](templates/platform-distribution-checklist.md)
 - [验证打分表](templates/verification-scorecard.md)
+- [脱敏案例复盘](cases/anonymized-case-review.md)：一家本地家装公司 12 周试点，基线、动作、复测分数与没用的动作
 
 ## 红线
 
