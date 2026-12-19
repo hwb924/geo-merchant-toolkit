@@ -24,6 +24,7 @@
 - [问题库生成指南](templates/question-bank-guide.md)
 - [平台分发清单](templates/platform-distribution-checklist.md)
 - [验证打分表](templates/verification-scorecard.md)
+- [监测打分脚本](scripts/README.md)：双周 5×5 打分的记录与汇总工具（纯标准库 Python，附虚构示例数据）
 - [脱敏案例复盘](cases/anonymized-case-review.md)：一家本地家装公司 12 周试点，基线、动作、复测分数与没用的动作
 
 ## 红线
