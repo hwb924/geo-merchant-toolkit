@@ -56,3 +56,7 @@ python3 scripts/scorecard.py report examples/sample-scores.csv
    不是内容质量问题。
 3. **按问题拆**：品类词问题（「XX 哪家好」）有分、长尾问题没分，
    说明问题库覆盖不够，回去补问题型弹药。
+
+## 单元测试
+
+在仓库根目录运行 `python3 -m unittest discover -s scripts`。
