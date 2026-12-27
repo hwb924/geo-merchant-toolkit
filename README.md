@@ -24,6 +24,7 @@
 - [问题库生成指南](templates/question-bank-guide.md)
 - [平台分发清单](templates/platform-distribution-checklist.md)
 - [验证打分表](templates/verification-scorecard.md)
+- [Schema.org 结构化数据模板](templates/schema-localbusiness.md)：官网单页 JSON-LD 模板，字段说明、不要填的字段与上线前自查
 - [监测打分脚本](scripts/README.md)：双周 5×5 打分的记录与汇总工具（纯标准库 Python，附虚构示例数据）
 - [脱敏案例复盘](cases/anonymized-case-review.md)：一家本地家装公司 12 周试点，基线、动作、复测分数与没用的动作
 - [常见问题 FAQ](FAQ.md)：效果周期、预算优先级、没官网怎么办、AI 说错信息怎么改、验证方法
